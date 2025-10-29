@@ -1,0 +1,25 @@
+{
+  "scorm": {
+    "version": "1.2"
+  },
+  "evaluation": {
+    "allowRetake": true,
+    "niveaux": {
+      "niveau1": {
+        "label": "Non acquis",
+        "description": "L'apprenant ne maîtrise pas la compétence",
+        "valeur": 0
+      },
+      "niveau2": {
+        "label": "Acquis",
+        "description": "L'apprenant maîtrise la compétence avec accompagnement",
+        "valeur": 1
+      },
+      "niveau3": {
+        "label": "Maîtrise",
+        "description": "L'apprenant maîtrise parfaitement la compétence en autonomie",
+        "valeur": 2
+      }
+    }
+  }
+}

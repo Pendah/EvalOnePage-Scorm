@@ -1,0 +1,35 @@
+{
+  "scorm": {
+    "version": "1.2"
+  },
+  "evaluation": {
+    "allowRetake": true,
+    "niveaux": {
+      "niveau1": {
+        "label": "Non acquis",
+        "description": "L'apprenant ne maîtrise pas du tout la compétence et nécessite une formation complète",
+        "valeur": 0
+      },
+      "niveau2": {
+        "label": "En cours d'acquisition",
+        "description": "L'apprenant commence à maîtriser la compétence mais nécessite encore beaucoup d'accompagnement",
+        "valeur": 1
+      },
+      "niveau3": {
+        "label": "Acquis",
+        "description": "L'apprenant maîtrise la compétence avec un accompagnement ponctuel",
+        "valeur": 2
+      },
+      "niveau4": {
+        "label": "Maîtrise",
+        "description": "L'apprenant maîtrise parfaitement la compétence en totale autonomie",
+        "valeur": 3
+      },
+      "niveau5": {
+        "label": "Expert",
+        "description": "L'apprenant maîtrise la compétence et peut former d'autres personnes",
+        "valeur": 4
+      }
+    }
+  }
+}

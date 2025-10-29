@@ -1,0 +1,155 @@
+{
+  "categories": [
+    {
+      "id": "cat1",
+      "titre": "Préparation et sécurité",
+      "competences": [
+        {
+          "id": "c1",
+          "libelle": "Identifier et vérifier les équipements de protection individuelle",
+          "ponderation": 1
+        },
+        {
+          "id": "c2",
+          "libelle": "Préparer et organiser le poste de travail selon les normes",
+          "ponderation": 1
+        },
+        {
+          "id": "c3",
+          "libelle": "Contrôler la température et régler le fer à souder",
+          "ponderation": 2
+        },
+        {
+          "id": "c4",
+          "libelle": "Identifier les composants et vérifier leur conformité",
+          "ponderation": 1
+        }
+      ]
+    },
+    {
+      "id": "cat2",
+      "titre": "Techniques de brasage CMS (Composants Montés en Surface)",
+      "competences": [
+        {
+          "id": "c5",
+          "libelle": "Braser des composants CMS passifs (résistances, condensateurs)",
+          "ponderation": 2
+        },
+        {
+          "id": "c6",
+          "libelle": "Braser des composants CMS actifs (circuits intégrés SOT, SOIC)",
+          "ponderation": 3
+        },
+        {
+          "id": "c7",
+          "libelle": "Braser des composants QFP (Quad Flat Package)",
+          "ponderation": 3
+        },
+        {
+          "id": "c8",
+          "libelle": "Braser des composants BGA (Ball Grid Array) avec station de reprise",
+          "ponderation": 4
+        }
+      ]
+    },
+    {
+      "id": "cat3",
+      "titre": "Techniques de brasage THT (Traversant)",
+      "competences": [
+        {
+          "id": "c9",
+          "libelle": "Braser des composants traversants standards",
+          "ponderation": 2
+        },
+        {
+          "id": "c10",
+          "libelle": "Braser des connecteurs et composants mécaniques",
+          "ponderation": 2
+        },
+        {
+          "id": "c11",
+          "libelle": "Réaliser un brasage de câbles",
+          "ponderation": 2
+        }
+      ]
+    },
+    {
+      "id": "cat4",
+      "titre": "Dessoudage et reprise",
+      "competences": [
+        {
+          "id": "c12",
+          "libelle": "Dessouder des composants CMS avec tresse à dessouder",
+          "ponderation": 2
+        },
+        {
+          "id": "c13",
+          "libelle": "Dessouder des composants THT avec pompe à dessouder",
+          "ponderation": 2
+        },
+        {
+          "id": "c14",
+          "libelle": "Utiliser une station à air chaud pour la reprise",
+          "ponderation": 3
+        },
+        {
+          "id": "c15",
+          "libelle": "Retirer des composants sans endommager le PCB",
+          "ponderation": 3
+        }
+      ]
+    },
+    {
+      "id": "cat5",
+      "titre": "Contrôle qualité et finition",
+      "competences": [
+        {
+          "id": "c16",
+          "libelle": "Inspecter visuellement les soudures selon normes IPC-A-610",
+          "ponderation": 2
+        },
+        {
+          "id": "c17",
+          "libelle": "Identifier les défauts de brasage (ponts, soudures froides, excès)",
+          "ponderation": 2
+        },
+        {
+          "id": "c18",
+          "libelle": "Corriger les défauts identifiés",
+          "ponderation": 2
+        },
+        {
+          "id": "c19",
+          "libelle": "Nettoyer le PCB et retirer les flux résiduels",
+          "ponderation": 1
+        },
+        {
+          "id": "c20",
+          "libelle": "Effectuer un contrôle électrique de continuité",
+          "ponderation": 2
+        }
+      ]
+    },
+    {
+      "id": "cat6",
+      "titre": "Techniques avancées",
+      "competences": [
+        {
+          "id": "c21",
+          "libelle": "Programmer et utiliser une station de reprise automatisée",
+          "ponderation": 3
+        },
+        {
+          "id": "c22",
+          "libelle": "Réaliser des modifications de PCB (cut & strap)",
+          "ponderation": 3
+        },
+        {
+          "id": "c23",
+          "libelle": "Diagnostiquer et réparer des cartes électroniques complexes",
+          "ponderation": 4
+        }
+      ]
+    }
+  ]
+}

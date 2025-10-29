@@ -1,0 +1,67 @@
+{
+  "categories": [
+    {
+      "id": "cat1",
+      "titre": "Préparation du poste de travail",
+      "competences": [
+        {
+          "id": "c1",
+          "libelle": "Préparer et organiser le poste de travail",
+          "ponderation": 1
+        },
+        {
+          "id": "c2",
+          "libelle": "Vérifier la conformité des équipements de protection",
+          "ponderation": 1
+        },
+        {
+          "id": "c3",
+          "libelle": "Contrôler la température du fer à souder",
+          "ponderation": 2
+        }
+      ]
+    },
+    {
+      "id": "cat2",
+      "titre": "Techniques de brasage",
+      "competences": [
+        {
+          "id": "c4",
+          "libelle": "Réaliser un brasage traversant (THT)",
+          "ponderation": 2
+        },
+        {
+          "id": "c5",
+          "libelle": "Réaliser un brasage en surface (CMS)",
+          "ponderation": 3
+        },
+        {
+          "id": "c6",
+          "libelle": "Dessouder un composant sans endommager le PCB",
+          "ponderation": 2
+        }
+      ]
+    },
+    {
+      "id": "cat3",
+      "titre": "Contrôle qualité",
+      "competences": [
+        {
+          "id": "c7",
+          "libelle": "Contrôler visuellement la qualité des soudures",
+          "ponderation": 2
+        },
+        {
+          "id": "c8",
+          "libelle": "Identifier et corriger les défauts de brasage",
+          "ponderation": 2
+        },
+        {
+          "id": "c9",
+          "libelle": "Nettoyer et finaliser le travail",
+          "ponderation": 1
+        }
+      ]
+    }
+  ]
+}

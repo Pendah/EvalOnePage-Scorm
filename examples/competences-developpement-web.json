@@ -1,0 +1,134 @@
+{
+  "categories": [
+    {
+      "id": "cat1",
+      "titre": "HTML & CSS",
+      "competences": [
+        {
+          "id": "c1",
+          "libelle": "Structurer une page HTML5 sémantique",
+          "ponderation": 2
+        },
+        {
+          "id": "c2",
+          "libelle": "Styliser une interface avec CSS3",
+          "ponderation": 2
+        },
+        {
+          "id": "c3",
+          "libelle": "Créer des mises en page responsive (Flexbox, Grid)",
+          "ponderation": 3
+        },
+        {
+          "id": "c4",
+          "libelle": "Optimiser l'accessibilité (WCAG)",
+          "ponderation": 2
+        }
+      ]
+    },
+    {
+      "id": "cat2",
+      "titre": "JavaScript",
+      "competences": [
+        {
+          "id": "c5",
+          "libelle": "Manipuler le DOM",
+          "ponderation": 2
+        },
+        {
+          "id": "c6",
+          "libelle": "Gérer les événements utilisateur",
+          "ponderation": 2
+        },
+        {
+          "id": "c7",
+          "libelle": "Utiliser les API natives du navigateur",
+          "ponderation": 2
+        },
+        {
+          "id": "c8",
+          "libelle": "Programmer en JavaScript moderne (ES6+)",
+          "ponderation": 3
+        },
+        {
+          "id": "c9",
+          "libelle": "Gérer l'asynchrone (Promises, async/await)",
+          "ponderation": 3
+        }
+      ]
+    },
+    {
+      "id": "cat3",
+      "titre": "Frameworks & Libraries",
+      "competences": [
+        {
+          "id": "c10",
+          "libelle": "Développer avec React ou Vue.js",
+          "ponderation": 3
+        },
+        {
+          "id": "c11",
+          "libelle": "Gérer l'état applicatif (Redux, Context API)",
+          "ponderation": 2
+        },
+        {
+          "id": "c12",
+          "libelle": "Utiliser un framework CSS (TailwindCSS, Bootstrap)",
+          "ponderation": 1
+        }
+      ]
+    },
+    {
+      "id": "cat4",
+      "titre": "Backend & API",
+      "competences": [
+        {
+          "id": "c13",
+          "libelle": "Consommer des API REST",
+          "ponderation": 2
+        },
+        {
+          "id": "c14",
+          "libelle": "Créer une API REST (Node.js, Express)",
+          "ponderation": 3
+        },
+        {
+          "id": "c15",
+          "libelle": "Gérer une base de données (SQL ou NoSQL)",
+          "ponderation": 2
+        },
+        {
+          "id": "c16",
+          "libelle": "Sécuriser une application (authentification, CORS)",
+          "ponderation": 3
+        }
+      ]
+    },
+    {
+      "id": "cat5",
+      "titre": "Outils & DevOps",
+      "competences": [
+        {
+          "id": "c17",
+          "libelle": "Utiliser Git pour le versionnement",
+          "ponderation": 2
+        },
+        {
+          "id": "c18",
+          "libelle": "Configurer un environnement de build (Vite, Webpack)",
+          "ponderation": 2
+        },
+        {
+          "id": "c19",
+          "libelle": "Déboguer et tester son code",
+          "ponderation": 2
+        },
+        {
+          "id": "c20",
+          "libelle": "Déployer une application (CI/CD)",
+          "ponderation": 2
+        }
+      ]
+    }
+  ]
+}
