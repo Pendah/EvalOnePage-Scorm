@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema targetNamespace="http://www.adlnet.org/xsd/adlcp_v1p3"
+           xmlns="http://www.adlnet.org/xsd/adlcp_v1p3"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified"
+           version="1.3">
+
+  <xs:annotation>
+    <xs:documentation xml:lang="en">
+      This is the XML Schema for SCORM 2004 4th Edition ADL Content Package Extension
+    </xs:documentation>
+  </xs:annotation>
+
+  <!-- Element Declarations -->
+
+  <xs:element name="location" type="xs:anyURI"/>
+
+  <xs:element name="timeLimitAction" type="timeLimitActionType"/>
+
+  <xs:element name="dataFromLMS" type="dataFromLMSType"/>
+
+  <xs:element name="completionThreshold" type="completionThresholdType"/>
+
+  <xs:element name="file">
+    <xs:complexType>
+      <xs:attribute name="href" use="required" type="xs:anyURI"/>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- Attribute Declarations -->
+
+  <xs:attribute name="scormType">
+    <xs:simpleType>
+      <xs:restriction base="xs:token">
+        <xs:enumeration value="sco"/>
+        <xs:enumeration value="asset"/>
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:attribute>
+
+  <!-- Type Definitions -->
+
+  <xs:simpleType name="timeLimitActionType">
+    <xs:restriction base="xs:token">
+      <xs:enumeration value="exit,message"/>
+      <xs:enumeration value="exit,no message"/>
+      <xs:enumeration value="continue,message"/>
+      <xs:enumeration value="continue,no message"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="dataFromLMSType">
+    <xs:restriction base="xs:normalizedString">
+      <xs:minLength value="0"/>
+      <xs:maxLength value="255"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="completionThresholdType">
+    <xs:restriction base="xs:decimal">
+      <xs:minInclusive value="0"/>
+      <xs:maxInclusive value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+</xs:schema>

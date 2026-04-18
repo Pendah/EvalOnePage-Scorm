@@ -8,6 +8,8 @@
   </head>
   <body>
     <div id="root"></div>
+    <!-- scormdriver.js doit être chargé avant l'app React (fonctions globales) -->
+    <script src="./scormdriver.js"></script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
